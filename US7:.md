@@ -1,0 +1,2 @@
+US7:1 As a user, I would like to be able to add an image on the add new location page.
+US7:1 As a user, I would like to be able to click the "LOG IT" button and see the home page populated with my new location.
