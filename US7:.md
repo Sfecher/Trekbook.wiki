@@ -1,2 +1,3 @@
-US7:1 As a user, I would like to be able to add an image on the add new location page. <br/>
-US7:1 As a user, I would like to be able to click the "LOG IT" button and see the home page populated with my new location. </br>
+For more inforamtion on the form: <a href="https://github.com/Sfecher/Trekbook/wiki/US5:"> US5 </a>
+US7:1 As a user, I would like to be able to add an image on the add new location page (SIZE REQUIREMENTS). <br/>
+US7:1 As a user, I would like to be able to fill in all of the information inside of the form, and when finished click the "LOG IT" button and see the home page populated with my new location. </br>
