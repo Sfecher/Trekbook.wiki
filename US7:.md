@@ -3,4 +3,4 @@ For more information on how to get to the "Add New Location" page: <a href="http
 http://localhost:8888/trekbook/addNew.php <br/>
 US7:1 As a user, I would like to be able to add an image on the add new location page (SIZE REQUIREMENTS). <br/>
 US7:2 As a user, I would like to be able to add an address to my location inside a textbox. <br/>
-US7:2 As a user, I would like to be able to add a location and address, click one or more category buttons, click one or more tags, add a photo, add some notes, and when finished click on the "LOG IT" button and see the home page populated with my new location. </br>
+US7:3 As a user, I would like to be able to add a location and address, click one or more category buttons, click one or more tags, add a photo, add some notes, and when finished click on the "LOG IT" button and see the home page populated with my new location. </br>
