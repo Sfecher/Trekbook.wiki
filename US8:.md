@@ -1,2 +1,2 @@
-http://localhost:8888/trekbook/addNew.php
+http://localhost:8888/trekbook/addNew.php <br>
 US8:1 As a user, I would like to be able to add a location and address, click one or more category buttons, click one or more tags, add a photo, add some notes, and when finished click on the "LOG IT" button and see the home page populated with my new location. </br>
